@@ -19,6 +19,6 @@ brew update
 brew upgrade portty
 ```
 
-Portty is open source under the Apache License 2.0. Source:
+Portty and this tap are open source under the [Apache License 2.0](LICENSE). Source:
 <https://github.com/corvuxmindware/portty>. Release binaries and checksums:
 <https://github.com/corvuxmindware/portty-releases/releases>.
